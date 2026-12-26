@@ -1,6 +1,6 @@
 # 项目状态 — Godot 源码研究（D:\github\godot）
 
-最后更新：2026-12-26 16:20（由 Codely 更新）
+最后更新：2026-12-26 16:35（由 DeepSeek 更新）
 本文件是《AIDOC 项目进度与目标跟踪规程》在本目录的入口，规程正文见 `D:\github\offline_renderer\AIDOC\README.md`。
 
 ## 一句话定位
@@ -10,6 +10,8 @@
 ## 当前里程碑
 
 无进行中的里程碑（按需启动）。
+
+关联项目 **offline_renderer** 继续推进中，进度不在本文件维护：见 `D:\github\offline_renderer\AIDOC\STATUS.md`（2026-12-26：M2 进行中，T-101/T-102/T-103 已完成，Next up T-104 glTF 场景加载）。
 
 ## 已完成（均已验证）
 
@@ -39,7 +41,8 @@ bin\godot.windows.template_debug.x86_64.console.exe --test --test-case="[Renderi
 ## 阻塞 / 风险
 
 - 无阻塞。
-- 本目录下的 `AIDOC/`、`CODELY.md`、`.codely-cli/`、P0 测试文件均为 Godot 仓库中的未跟踪项，Godot 已跟踪文件未改动。
+- `AIDOC/` 已在分支 **`godot_mine`** 纳入版本管理（首个 AIDOC 提交 `a38fbad06e`，其后有本次交接更新）；该分支本地领先 `origin/godot_mine`，需在 GitHub Desktop 推送。Godot 源码（`master` = `1d0a6fe`）未改动。
+- `CODELY.md`、`tests/servers/rendering/test_rendering_device_headless.cpp` 仍未跟踪；`.codely-cli/` 在 `.git/info/exclude` 中。换机时请整盘拷贝 `D:\github\godot` 或另行保留未跟踪文件。
 
 ## 本次未验证事项
 
